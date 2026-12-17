@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005458-C5E5-OddCliqueFreeGraphsDiameterConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "91b54a5e834fc64a1603af8dfb5672ea1f20e701b251a867837d3e3ceba9a93f",
+      "source": {
+        "revision": "2efe40cb89fac429ae3d90cbd25c8ea2a5a0ac4a",
+        "path": "README.md",
+        "sha256": "10ecf87cc26dc46b3ed048f6200697d54202b9aa4ead53fc7f2cc7651960eca3",
+        "authors": [
+          "Paul Erdős",
+          "János Pach",
+          "Richard Pollack",
+          "Zsolt Tuza"
+        ],
+        "locator": "Conjecture (ii) on printed page 79",
+        "prior_credit": "Erdős, Pach, Pollack, and Tuza proposed the bound and gave constructions supporting its coefficient. Their Theorem 2 gives the triangle-free bound, which covers the boundary case outside the stated conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each such fixed pair $r,d$, does there exist a real constant $C\\ge 0$ such that every graph $G$ satisfying the assumptions obeys\n\n$$\nD(G) \\le \\frac{3r-1}{r}\\,\\frac{n}{d}+C.\n$$\n\nThe constant may depend on $r$ and $d$ and is uniform over $n$ and $G$.",
+          "title": "Erdős, Pach, Pollack, and Tuza’s diameter conjecture for graphs excluding an odd-order clique",
+          "value": "The formalization records the separate odd-clique diameter coefficient and spells out the fixed-degree quantifiers so that the original conjecture can be verified independently."
+        },
+        "zh": {
+          "statement": "对于每组满足上述条件的固定参数 $r,d$，是否存在实常数 $C\\ge 0$，使每个满足假设的图 $G$ 都满足\n\n$$\nD(G) \\le \\frac{3r-1}{r}\\,\\frac{n}{d}+C.\n$$\n\n常数可依赖于 $r$ 和 $d$，对顶点数 $n$ 及图 $G$ 统一。",
+          "title": "Erdős、Pach、Pollack 和 Tuza 关于禁奇数阶团图的直径猜想",
+          "value": "形式化明确禁奇数阶团时的直径系数，并写出固定最小度所对应的量词，使原猜想可以独立核验。"
+        }
+      }
+    }
+  }
 }
